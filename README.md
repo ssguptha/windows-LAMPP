@@ -1,4 +1,4 @@
-# LocalServer Stack (Portable AMP + MariaDB Engine)
+# LAMPP (Local Apache, MariaDB & PHP Platform)
 
 A completely clean, zero-bloat, fully decoupled development environment for Windows 10/11. This repository provisions a local web server stack containing Apache (HTTP/HTTPS), PHP, and MariaDB (LTS) directly inside a modular filesystem (`C:\LocalServer`) with zero persistent OS modifications, registries, or background services.
 
