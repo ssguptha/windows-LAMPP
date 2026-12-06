@@ -9,7 +9,7 @@ A completely clean, zero-bloat, fully decoupled development environment for Wind
 You can spin up this entire server environment from scratch without downloading files through a browser. Open **Command Prompt (cmd) as an Administrator** and execute this single-line orchestration command:
 
 ```cmd
-curl -sL https://raw.githubusercontent.com/ssguptha/windows-LocalServer-Stack/main/win-amp-setup.bat -o "%userprofile%\Desktop\win-amp-setup.bat" && "%userprofile%\Desktop\win-amp-setup.bat"
+curl -sL https://raw.githubusercontent.com/ssguptha/windows-LAMPP/main/win-amp-setup.bat -o "%userprofile%\Desktop\win-amp-setup.bat" && "%userprofile%\Desktop\win-amp-setup.bat"
 
 ```
 
