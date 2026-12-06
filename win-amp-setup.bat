@@ -1,5 +1,5 @@
 @echo off
-title LocalServer Master Setup (Production Release)
+title LAMPP (Local Apache, MariaDB & PHP Platform) - LocalServer Master Setup (Production Release)
 cls
 
 :: Force execution to happen as Admin
