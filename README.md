@@ -55,7 +55,7 @@ The project includes only the essential components required for local PHP develo
 | Component | Version / Details |
 |---|---|
 | Operating System | Windows 10 / 11 |
-| Apache HTTP Server | 2.4.67 |
+| Apache HTTP Server | 2.4.71 |
 | PHP | 5 selectable versions |
 | PHP Build | Thread Safe (TS) |
 | MariaDB | 10.11.7 LTS |
