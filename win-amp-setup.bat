@@ -57,7 +57,7 @@ if "%PHP_VER%"=="" echo [!] Invalid choice, try again.
 if "%PHP_VER%"=="" goto version_menu
 
 :: Core runtime components
-set "APACHE_URL=https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.67-260504-Win64-VS18.zip"
+set "APACHE_URL=https://www.apachelounge.com/download/VS18/binaries/httpd-2.4.71-261112-Win64-VS18.zip"
 set "MARIADB_URL=https://archive.mariadb.org/mariadb-10.11.7/winx64-packages/mariadb-10.11.7-winx64.zip"
 
 echo.
@@ -66,7 +66,7 @@ echo  PREPARING ENVIRONMENT
 echo ===================================================
 echo Directory Base: C:\LocalServer
 echo Tools to be installed...
-echo Apache Version:   2.4.67
+echo Apache Version:   2.4.71
 echo MariaDB Version:   10.11.7
 echo Selected PHP:   %PHP_VER%
 echo.
